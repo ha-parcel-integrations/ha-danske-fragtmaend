@@ -50,6 +50,7 @@ A custom Home Assistant integration that tracks your [Danske Fragtmænd](https:/
 - Home Assistant 2025.12 or newer
 - A Danske Fragtmænd consignment and its tracking link (`https://trace.fragt.dk/#/trackTrace/…`) from the carrier's text message or e-mail, or its consignment number — no account needed
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Marketplace (recommended)
@@ -65,6 +66,7 @@ Restart Home Assistant if it asks you to.
 ### Manual
 
 Copy `custom_components/danske_fragtmaend` into your `config/custom_components/` folder and restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
