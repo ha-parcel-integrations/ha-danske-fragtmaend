@@ -13,7 +13,7 @@
 
 A custom Home Assistant integration that tracks your [Danske Fragtmænd](https://www.fragt.dk) consignments in Denmark. No account is needed: paste the tracking link from the text message or e-mail Danske Fragtmænd sends you, or enter the consignment number.
 
-> ⚠️ **Pre-1.0 release.** One real consignment has been followed from registration to delivery. Errors, delays, cancellations and parcelshop deliveries have not been seen yet. Anything the integration does not recognise — a status, an event code, a consignment state, a new field, a date it cannot read, or a saved key the carrier refuses — logs one `WARNING` with a ready-made issue link instead of failing silently. Please [report it](https://github.com/ha-parcel-integrations/ha-danske-fragtmaend/issues/new?template=unrecognised_status.yml) when you see one.
+> ⚠️ **Not everything is confirmed yet.** One real consignment has been followed from registration to delivery. Errors, delays, cancellations and parcelshop deliveries have not been seen yet. Anything the integration does not recognise — a status, an event code, a consignment state, a new field, a date it cannot read, or a saved key the carrier refuses — logs one `WARNING` with a ready-made issue link instead of failing silently. Please [report it](https://github.com/ha-parcel-integrations/ha-danske-fragtmaend/issues/new?template=unrecognised_status.yml) when you see one.
 
 ## Contents
 
